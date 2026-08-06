@@ -1,0 +1,6 @@
+{
+  "name": "Python Quest: เกมทบทวนภาษาไพทอน",
+  "description": "เกมการสอนและทบทวนเนื้อหาโปรแกรมมิ่งภาษา Python พร้อมระบบภารกิจ 3 ด่าน คลังคำถาม 20 ข้อ ระบบเหรียญรางวัล แดชบอร์ดบันทึกผลการเรียน และวิเคราะห์คะแนนผู้เรียน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
